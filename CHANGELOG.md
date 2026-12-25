@@ -2,6 +2,16 @@
 
 Release notes for Nivora, the macOS network intelligence app.
 
+## 0.5.6 — 2026-12-07
+
+- The app is fully self-contained: it carries its own Python 3.13 runtime and the collector ships as compiled bytecode (.pyc). No readable Python source ships in the app, and it no longer depends on the system's python3.
+
+## 0.5.5 — 2026-12-06
+
+- The licence status line no longer covers the lower half of the sidebar host footer.
+- Licence: Nivora is now under the Zyvor Production License v1.0 (free for non-production use, a paid commercial licence for production use).
+- The install guide says what else to remove when uninstalling.
+
 ## 0.5.4 — 2026-11-19
 
 - Licence: an optional licence key. **Nivora > Licence…** shows your licence status. A free 30-day trial key is available from sales@zyvor.dev; licences are bought at https://zyvor.dev/buy. Nothing is disabled without a key. Earlier paid purchases keep their perpetual licence and need no key.
