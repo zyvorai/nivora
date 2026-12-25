@@ -20,7 +20,7 @@
 
 ## Quickstart
 
-1. Download the DMG and its `.sha256` checksum from the [latest release](https://github.com/zyvorai/nivora/releases/latest). The app needs macOS 15 or later on Apple silicon, is signed with our Apple Developer ID and notarized.
+1. Download the DMG from the [latest release](https://github.com/zyvorai/nivora/releases/latest). The release notes list its SHA-256; compare it with `shasum -a 256 Nivora-*.dmg`. The app needs macOS 15 or later on Apple silicon, is signed with our Apple Developer ID and notarized.
 2. Drag Nivora to Applications and open it. [Install](docs/INSTALL.md)
 3. The app runs without a key. For a 30-day trial key, email **sales@zyvor.dev** and enter it under **Nivora > Licence…**
 
