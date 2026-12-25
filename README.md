@@ -9,6 +9,8 @@
 
 </div>
 
+<p align="center"><b>Know what your Mac is talking to, without sending that answer anywhere.</b></p>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/ux/native-dark-flows.png">
   <img alt="The Flows pane of the native app, showing connections from simulated demo data." src="docs/ux/native-light-flows.png">
@@ -26,17 +28,79 @@
 
 ## What you get
 
-| Feature | What it does |
-|---|---|
-| **Applications and flows** | Traffic grouped by app with live rates; each connection with protocol, endpoint, state, interface and RTT. |
-| **Health** | A 0-100 score from route, DNS, latency, interfaces and safety, each part explained, with a local, offline investigator. |
-| **Time Machine** | DNS, VPN, listener, interface and traffic-spike events, stored locally in SQLite. |
-| **Insights and alerts** | A per-app trust score from visible checks; alerts for exposed services and DNS or tunnel surprises. They explain and never block. |
-| **Exports** | CSV, JSON or NDJSON, with optional redaction of private IPs, MACs, SSID and hostname. |
-| **FluxVM** | When FluxVM is running, its VMs and sandboxes appear beside host traffic. |
-| **Private by design** | No account, no cloud, no telemetry upload, no payloads. Nothing is blocked unless you say so. |
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Applications and flows**
+
+Traffic grouped by app with live rates; each connection with protocol, endpoint, state, interface and RTT.
+
+</td>
+<td width="33%" valign="top">
+
+**Health**
+
+A 0-100 score from route, DNS, latency, interfaces and safety, each part explained, with a local, offline investigator.
+
+</td>
+<td width="33%" valign="top">
+
+**Time Machine**
+
+DNS, VPN, listener, interface and traffic-spike events, stored locally in SQLite.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Insights and alerts**
+
+A per-app trust score from visible checks; alerts for exposed services and DNS or tunnel surprises. They explain and never block.
+
+</td>
+<td width="33%" valign="top">
+
+**Exports**
+
+CSV, JSON or NDJSON, with optional redaction of private IPs, MACs, SSID and hostname.
+
+</td>
+<td width="33%" valign="top">
+
+**FluxVM**
+
+When FluxVM is running, its VMs and sandboxes appear beside host traffic.
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+
+**Private by design**
+
+No account, no cloud, no telemetry upload, no payloads. Nothing is blocked unless you say so.
+
+</td>
+<td width="33%"></td>
+<td width="33%"></td>
+</tr>
+</table>
 
 **Limit:** the notarized build has no content filter or capture helper (Apple's NetworkExtension entitlement is not available to us), so per-app attribution uses the built-in collector. See [NetworkExtension](docs/NETWORKEXTENSION.md).
+
+## How it works
+
+```mermaid
+flowchart LR
+  C["Collectors<br/>nettop, lsof, macOS network state,<br/>FluxVM, NetworkExtension when entitled"] --> N[Normalized flows]
+  N --> I["Health, diagnosis,<br/>behaviour, exposure, alerts"]
+  I --> S[("Local SQLite history")]
+  S --> U["Mac app, API,<br/>command line, MCP"]
+```
+
+Details: [Architecture](docs/ARCHITECTURE.md). The notarized build uses the built-in collector (see the limit above).
 
 ## Documentation
 
