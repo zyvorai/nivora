@@ -5,9 +5,9 @@ This product includes software developed at Zyvor AI Labs (https://zyvor.dev).
 Licensed under the Zyvor Production Licence v2.0
 (SPDX: LicenseRef-Zyvor-Production-2.0).
 
-A 30-day trial is available on request from sales@zyvor.dev (a paid evaluation
-Order at no charge); production and any other use needs a paid Order under the
-Zyvor Production Licence v2.0.
+Under the Free Use Addendum, evaluation is free for 60 days on any number of nodes (no production use), and
+use on up to 3 nodes for your own internal operations, production included, is free; beyond that a paid Order
+is needed.
 
 Nivora is a Zyvor product. macOS, NetworkExtension, SwiftUI and Virtualization.framework are Apple technologies and trademarks of their respective owners. FluxVM is a Zyvor product and is integrated through its local REST API.
 Dependencies retain their respective licenses; Nivora's collector and web UI have none beyond the Python standard library.
