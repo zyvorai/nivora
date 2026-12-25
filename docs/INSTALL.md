@@ -7,8 +7,8 @@ download against the `.sha256` shown on the payment page or sent on request. Lic
 
 ## Install
 
-1. Download `Nivora-X.Y.Z.dmg` and `Nivora-X.Y.Z.dmg.sha256` from [Releases](https://github.com/zyvorai/nivora/releases).
-2. Verify the download: `shasum -a 256 Nivora-X.Y.Z.dmg` must print the value in the `.sha256` file.
+1. Download `Nivora-X.Y.Z.dmg` from [Releases](https://github.com/zyvorai/nivora/releases).
+2. Verify the download: `shasum -a 256 Nivora-X.Y.Z.dmg` must print the SHA-256 in that release's notes (or in the `.sha256` file, where the release has one).
 3. Open the DMG and drag **Nivora** to **Applications**.
 4. Open Nivora. The build is signed with our Apple Developer ID. Notarized by Apple; macOS shows its standard first-open confirmation for apps downloaded from the internet.
 
